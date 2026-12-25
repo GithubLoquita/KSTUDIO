@@ -1,0 +1,6 @@
+{
+  "name": "KRONIUM STUDIO",
+  "description": "Create Without Limits — Professional browser-based non-linear video editing studio with multitrack timeline, real-time effects, color grading, audio mixing, captions, local IndexedDB storage, and direct video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
